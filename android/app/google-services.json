@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "236478038897",
+    "project_id": "todo-bloc-app-35711",
+    "storage_bucket": "todo-bloc-app-35711.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236478038897:android:d96e77392781e0941becd0",
+        "android_client_info": {
+          "package_name": "com.example.todo_bloc_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9cL_KoFQDMcP-oyH--pDsrQdJXTjSe7s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
